@@ -1,0 +1,9 @@
+
+{
+  "name": "FloraLens AI",
+  "description": "A minimalist intelligent lens for identifying plants, trees, and herbs using advanced AI vision and geolocation mapping.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
